@@ -1,0 +1,41 @@
+text,label
+"Double billed for yesterday's commute.",billing
+"Hey support, I noticed a $9.50 charge on my visa from Sunday even though I docked well under the 30 minute limit, can you reverse that?",billing
+"Why did my bank statement show two separate withdrawals for a single ride?",billing
+"My corporate promo code didn't apply at checkout and I got charged full price.",billing
+"Need an itemized receipt for my October rides so I can expense them at work.",billing
+"I was still billed for a day pass after the app crashed before unlocking anything.",billing
+"There is an unexpected $25 hold on my debit card that hasn't cleared in four days.",billing
+"Wrong tax rate listed on my latest monthly renewal invoice.",billing
+"Please refund the late return fee, the app timer kept running after I locked the frame.",billing
+"Charged $14 for a two minute trip, definately a glitch.",billing
+"Flat front tire on cruiser 4412.",bike_fault
+"The left brake lever goes straight to the grip with almost no stopping power on bike 8831.",bike_fault
+"Chain slipped off the sprocket halfway up the hill and got jammed.",bike_fault
+"Saddle clamp is stripped so the seat drops all the way down every time I hit a bump.",bike_fault
+"Front headlight flickers and dies whenever I pedal fast.",bike_fault
+"Right pedal bearings are grinding loudly and feel like they might seize up.",bike_fault
+"Handlebar stem is twisted slightly to the left compared to the front wheel.",bike_fault
+"Rear fender is bent and rubbing constantly against the back tire.",bike_fault
+"Shifter cable seems snapped, stuck in the hardest gear.",bike_fault
+"Kickstand spring is broken so the bike tips over unless leaned against a wall.",bike_fault
+"No bikes left at Spadina and College.",station
+"Every single dock at the Waterfront terminal is full and I'm late for my train.",station
+"The payment kiosk screen at Dundas West is completely black and unresponsive.",station
+"Tried three different docking points at King and Bathurst and none of them would release a bicycle.",station
+"Green light never came on when I pushed my bike into slot 6 at St George.",station
+"QR code scanner on the rack at Trinity Bellwoods isn't reading my phone.",station
+"This rack has been completely empty every morning around 8:30 AM this week.",station
+"Docking station at Broadview is offline and won't accept returns.",station
+"Can you service the terminal near the ferry docks? Half the latches are jammed.",station
+"Station map shows four available bikes at Yonge and Eglinton, but the rack is empty when I arrived.",station
+"Locked out of my profile.",account
+"I updated my email address last week and now my annual pass isn't showing up when I sign in.",account
+"Two-factor SMS code never arrives so I can't access the mobile app.",account
+"How do I cancel auto-renewal on my student membership before next month?",account
+"Need to update the phone number linked to my rider profile.",account
+"App keeps logging me out every time I minimize it on iOS.",account
+"Can I merge two accounts that were created under different email addresses?",account
+"My saved home address and payment preferences keep resetting.",account
+"Requesting permanent deletion of my user profile and ride history.",account
+"Forgot my login credentials and the password reset link says expired right away.",account
