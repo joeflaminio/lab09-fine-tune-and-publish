@@ -1,0 +1,3 @@
+split,sample_size,seed,method,selected_from_val,accuracy,macro_f1
+test,300,42,distilbert_full,True,0.8541666666666666,0.8480153976538849
+test,300,42,tfidf_logreg,False,0.8375,0.8413825646553781
