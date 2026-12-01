@@ -192,3 +192,22 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+def save_test_confusion_matrix(y_true: list[str], y_pred: list[str], reports_dir: Path) -> None:
+    """Save test confusion matrix as both CSV and PNG."""
+    import matplotlib.pyplot as plt
+    from sklearn.metrics import ConfusionMatrixDisplay, confusion_matrix
+
+    labels = ["billing", "bike_fault", "station", "account"]
+    cm = confusion_matrix(y_true, y_pred, labels=labels)
+    cm_df = pd.DataFrame(cm, index=[f"true_{l}" for l in labels], columns=[f"pred_{l}" for l in labels])
+    cm_df.to_csv(reports_dir / "test_confusion_matrix.csv")
+
+    fig, ax = plt.subplots(figsize=(6, 5))
+    disp = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=labels)
+    disp.plot(ax=ax, cmap="Blues", colorbar=False)
+    ax.set_title("Test Set Confusion Matrix (distilbert_full)")
+    fig.tight_layout()
+    fig.savefig(reports_dir / "confusion_matrix.png", dpi=150)
+    plt.close(fig)
