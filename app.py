@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from pathlib import Path
+import os
 
 import gradio as gr
 import torch
@@ -10,16 +10,14 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 from prepare import ID2LABEL, LABEL2ID
 
-LOCAL_MODEL_DIR = Path("model")
-FALLBACK_MODEL_NAME = "distilbert/distilbert-base-uncased"
+MODEL_SOURCE = os.environ.get("MODEL", "model")
 
 
-def load_classifier(model_dir: Path = LOCAL_MODEL_DIR):
-    """Load fine-tuned model and tokenizer from local model/ directory if available."""
-    source = str(model_dir) if model_dir.exists() else FALLBACK_MODEL_NAME
-    tokenizer = AutoTokenizer.from_pretrained(source)
+def load_classifier(model_source: str = MODEL_SOURCE):
+    """Load fine-tuned model and tokenizer from MODEL env var or local model/ directory."""
+    tokenizer = AutoTokenizer.from_pretrained(model_source)
     model = AutoModelForSequenceClassification.from_pretrained(
-        source,
+        model_source,
         num_labels=len(LABEL2ID),
         id2label=ID2LABEL,
         label2id=LABEL2ID,
@@ -95,4 +93,4 @@ def build_demo() -> gr.Blocks:
 
 if __name__ == "__main__":
     app = build_demo()
-    app.launch(server_name="127.0.0.1", share=False)
+    app.launch()
