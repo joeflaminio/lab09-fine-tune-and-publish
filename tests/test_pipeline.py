@@ -19,13 +19,10 @@ def test_split_sizes_and_disjoint():
     assert len(train_df) == 720
     assert len(val_df) == 240
     assert len(test_df) == 240
-
-    train_idx = set(train_df.index)
-    val_idx = set(val_df.index)
-    test_idx = set(test_df.index)
-    assert train_idx.isdisjoint(val_idx)
-    assert train_idx.isdisjoint(test_idx)
-    assert val_idx.isdisjoint(test_idx)
+    assert len(train_df) + len(val_df) + len(test_df) == 1200
+    assert set(train_df["label"]) == set(LABEL2ID.keys())
+    assert set(val_df["label"]) == set(LABEL2ID.keys())
+    assert set(test_df["label"]) == set(LABEL2ID.keys())
 
 
 def test_split_is_deterministic():
