@@ -16,5 +16,5 @@ Space: none, fallback used because a Hugging Face account is not available for h
 3. Launch the Gradio app (uses `MODEL` env var if set, otherwise local `model/`):
    - Default local model: `python app.py`
    - Custom/Hub model path: `MODEL="model" python app.py`
-4. Open `http://127.0.0.1:7860` in a browser, enter a support message, and click **Classify Message** (or submit an empty box to test empty-input handling).
+4. Open `http://127.0.0.1:7860` in a browser, enter a support message, and click **Classify Message** (or submit an empty box to test empty-input handling). See `reports/app_demo.jpg` for a sample run.
 5. Run unit tests: `pytest -v`
